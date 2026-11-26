@@ -35,3 +35,5 @@ from work projects; use only the public demo apps listed in README.md.
 - API only: `pytest -m api`
 - UI only, with a visible browser: `pytest -m ui --headed`
 - One test: `pytest tests/ui/test_login.py::test_standard_user_can_log_in`
+
+All code, comments, Gherkin scenarios, test names and commit messages must be in English.
