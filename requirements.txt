@@ -1,3 +1,4 @@
 pytest>=9.0
 pytest-playwright>=0.10
 requests>=2.34
+pytest-bdd>=9.0
