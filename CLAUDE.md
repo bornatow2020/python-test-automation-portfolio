@@ -37,3 +37,18 @@ from work projects; use only the public demo apps listed in README.md.
 - One test: `pytest tests/ui/test_login.py::test_standard_user_can_log_in`
 
 All code, comments, Gherkin scenarios, test names and commit messages must be in English.
+
+## BDD tests and the agent workflow
+
+- Feature files live in `features/<area>.feature`, step definitions in
+  `tests/bdd/test_<area>_bdd.py`, shared steps in `tests/bdd/conftest.py`.
+- Gherkin uses declarative business language; no selectors or UI details in steps.
+- Locator priority in page objects: `get_by_role`, then `[data-test='...']`,
+  then other CSS. No XPath.
+- `/new-feature <feature>` runs the agent workflow: test-designer, my approval
+  of the feature file, test-implementer, test-reviewer. Invoking it is my explicit
+  request for full code, so learning mode does not apply to it. I review the
+  Gherkin before implementation and the diff before committing.
+- The Playwright MCP is used only to explore the app while designing tests.
+  Tests never depend on it; they run with plain `pytest` locally and in CI.
+- Run tests with the project virtual environment: `.venv/Scripts/python -m pytest`.
