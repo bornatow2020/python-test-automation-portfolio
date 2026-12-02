@@ -8,6 +8,12 @@ with **pytest** and **requests**, running in **GitHub Actions**.
 New BDD tests are designed with an AI-assisted workflow in **Claude Code** and the
 **Playwright MCP** server, with a human review at every step.
 
+Sister projects with the same tests and the same workflow:
+[csharp-test-automation-portfolio](https://github.com/bornatow2020/csharp-test-automation-portfolio)
+(Playwright for .NET, Reqnroll, RestSharp, NUnit) and
+[typescript-test-automation-portfolio](https://github.com/bornatow2020/typescript-test-automation-portfolio)
+(Playwright Test, playwright-bdd, Playwright API testing).
+
 The tests run against public demo applications built for practising test automation:
 
 | Area | Application | Tool |
@@ -133,5 +139,5 @@ Base URLs can be changed with the environment variables `UI_BASE_URL` and `API_B
 - [ ] API: validate the response schema
 - [ ] Run tests in parallel with `pytest-xdist`
 - [ ] HTML or Allure report published from CI
-- [ ] Sister projects with the same setup in C# (Playwright for .NET, Reqnroll, RestSharp)
-      and Java (Playwright for Java, Cucumber, REST Assured)
+- [x] Sister projects with the same tests and workflow in C#/.NET and TypeScript (links above)
+- [ ] Sister project in Java (Playwright for Java, Cucumber, REST Assured)
